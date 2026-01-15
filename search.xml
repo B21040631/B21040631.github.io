@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>2026-1-14</title>
+    <url>/2026/01/14/2026-1-13/</url>
+    <content><![CDATA[<h1 id="博客搭建"><a href="#博客搭建" class="headerlink" title="博客搭建"></a>博客搭建</h1><p>搭建博客的初衷有两个，其一是我想给我自己留下一点什么，希望我迷茫的时候可以看一看，其二是记录我每天</p>
+<h2 id="搭建步骤"><a href="#搭建步骤" class="headerlink" title="搭建步骤"></a>搭建步骤</h2><p>1、安装Node.js+Git（npm自动附带）<br>2、全局安装初始化 Hexo:‘npm install -g hexo-cli’<br>3、初始化博客：‘hexo init MyBlog’<br>4、安装依赖:‘npm install’<br>5、本地预览：‘hexo g &amp;&amp; hexo s’<br>6、部署到Github：<br>  （1）安装部署插件：‘npm install hexo-deployer-git –save’<br>  （2）修改配置文件_config.yml，加入以下代码：<br>    deploy:<br>      type: git<br>      repo:<a href="https://github.com/B21040631/B21040631.github.io.git">https://github.com/B21040631/B21040631.github.io.git</a><br>      branch:main<br>  （3）Ctrl+S</p>
+<h2 id="后续发布"><a href="#后续发布" class="headerlink" title="后续发布"></a>后续发布</h2><p>1、hexo new “new title”<br>2、执行部署命令：hexo clean 清楚旧缓存（避免部署后显示异常）<br>3、hexo g 生成静态文件<br>4、hexo d 部署到Github<br>5、终端显示Deploy done: git则代表成功</p>
+<h2 id="hexo常见命令"><a href="#hexo常见命令" class="headerlink" title="hexo常见命令"></a>hexo常见命令</h2><p>hexo clean &amp;&amp; hexo g &amp;&amp; hexo s  清除缓存+生成+预览<br>hexo clean &amp;&amp; hexo g &amp;&amp; hexo d  部署到Github</p>
+<h1 id="Markdown正文排版格式"><a href="#Markdown正文排版格式" class="headerlink" title="Markdown正文排版格式"></a>Markdown正文排版格式</h1><p>格式教程</p>
+<h2 id="标题"><a href="#标题" class="headerlink" title="标题"></a>标题</h2><p>用 # 表示层级，# 越多层级越低（最多 6 级），# 后加空格再写标题</p>
+<h2 id="段落与换行"><a href="#段落与换行" class="headerlink" title="段落与换行"></a>段落与换行</h2><p>段落：直接输入文字，段落与段落之间空一行<br>换行：在行尾添加两个以上空格，然后回车，或者使用 HTML 的 <br> 标签，形如<br>标签换行<br></p>
+<h2 id="强调（加粗、斜体、删除线）"><a href="#强调（加粗、斜体、删除线）" class="headerlink" title="强调（加粗、斜体、删除线）"></a>强调（加粗、斜体、删除线）</h2><p><em>斜体文字</em> 或 <em>斜体文字</em><br><br><strong>加粗文字</strong> 或 <strong>加粗文字</strong><br><br><em><strong>加粗斜体文字</strong></em> 或 <em><strong>加粗斜体文字</strong></em><br><br><del>删除线文字</del><br></p>
+<h2 id="列表"><a href="#列表" class="headerlink" title="列表"></a>列表</h2><p>无序列表：使用 *、- 或 + 作为列表标记<br></p>
+<p>有序列表：使用数字+点+空格作为列表标记</p>
+<h2 id="链接"><a href="#链接" class="headerlink" title="链接"></a>链接</h2><h3 id="文字链接（跳转网页）"><a href="#文字链接（跳转网页）" class="headerlink" title="文字链接（跳转网页）"></a>文字链接（跳转网页）<br></h3><p><a href="%E9%93%BE%E6%8E%A5%E5%9C%B0%E5%9D%80" title="可选提示语，鼠标悬停时显示">链接显示文本</a><br><br>e.g“<a href="https://hexo.io/" title="Hexo 官方文档">Hexo 官网</a>”<br><br>效果：<a href="https://hexo.io/" title="Hexo 官方文档">Hexo 官网</a></p>
+<h3 id="图片链接"><a href="#图片链接" class="headerlink" title="图片链接"></a>图片链接</h3><p>网络图片：<img src="/.com//%E5%9B%BE%E7%89%87%E5%9C%B0%E5%9D%80" alt="图片加载失败时的提示文字" title="可选提示语"><br><br>本地图片：先把图片放到 my-blog&#x2F;source&#x2F;images&#x2F; 文件夹，再写路径 !<br><br><a href="/images/%E5%9B%BE%E7%89%87%E5%90%8D.jpg">提示文字</a>（&#x2F; 代表 source 文件夹）</p>
+<h2 id="代码块"><a href="#代码块" class="headerlink" title="代码块"></a>代码块</h2><p>行内代码：使用反引号 &#96; 包裹代码片段<br><br>多行代码块：使用三个反引号 &#96;&#96;&#96; 包裹代码块，并可指定</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo new <span class="string">&quot;文章标题&quot;</span>  <span class="comment"># 创建新文章</span></span><br><span class="line">hexo g  <span class="comment"># 生成静态文件</span></span><br><span class="line">hexo s  <span class="comment"># 本地预览</span></span><br><span class="line">hexo d  <span class="comment"># 部署到 GitHub</span></span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>说明</category>
+      </categories>
+      <tags>
+        <tag>指南，教程，写作格式</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Hello World</title>
+    <url>/2026/01/13/hello-world/</url>
+    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+]]></content>
+  </entry>
+</search>
